@@ -1,0 +1,15 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test work directories
+test_workspace/
+test_repos/
+
+# Backup and temporary files
+*.backup*
+.backup*
+
+# macOS files
+.DS_Store
